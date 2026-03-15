@@ -1,1 +1,242 @@
-# Tarefas
+# TeamFlow – Sistema de Gerenciamento de Tarefas
+
+## 📌 Sobre o Projeto
+
+**TeamFlow** é uma aplicação web de gerenciamento de tarefas desenvolvida utilizando a plataforma no-code **Bubble**.
+
+O objetivo do sistema é permitir que equipes organizem atividades, acompanhem o progresso de tarefas e colaborem por meio de comentários e notificações dentro de um ambiente centralizado.
+
+A aplicação foi criada como parte de um desafio acadêmico com o objetivo de desenvolver um **MVP (Minimum Viable Product)** funcional em até 30 dias, utilizando ferramentas no-code/low-code.
+
+---
+
+# 🎯 Problema Resolvido
+
+Equipes de trabalho frequentemente enfrentam dificuldades para:
+
+* Organizar tarefas de forma clara
+* Acompanhar o progresso de atividades
+* Manter comunicação centralizada
+* Evitar perda de informações em mensagens ou planilhas
+
+O **TeamFlow** resolve esse problema oferecendo um portal colaborativo onde membros da equipe podem criar, acompanhar e atualizar tarefas em tempo real.
+
+---
+
+# 👥 Público-Alvo
+
+A aplicação é destinada principalmente a:
+
+* Pequenas empresas
+* Startups
+* Times de desenvolvimento
+* Equipes remotas
+* Estudantes em projetos colaborativos
+
+---
+
+# 🚀 Funcionalidades
+
+A aplicação oferece as seguintes funcionalidades principais:
+
+### 👤 Autenticação de Usuários
+
+* Cadastro de novos usuários
+* Login com e-mail e senha
+* Recuperação de senha
+
+---
+
+### 📋 Gerenciamento de Tarefas
+
+* Criar novas tarefas
+* Definir responsável
+* Adicionar descrição
+* Definir data de vencimento
+* Atualizar status da tarefa
+
+---
+
+### 📊 Dashboard de Controle
+
+O sistema possui um painel que exibe:
+
+* Total de tarefas
+* Tarefas pendentes
+* Tarefas em andamento
+* Tarefas concluídas
+
+---
+
+### 💬 Comentários nas Tarefas
+
+Usuários podem comentar em tarefas, permitindo comunicação direta entre os membros da equipe.
+
+---
+
+### 🔔 Sistema de Notificações
+
+Sempre que uma ação relevante ocorre (comentários ou atualizações), notificações são exibidas no painel do usuário.
+
+---
+
+# 🖥️ Demonstração da Aplicação
+
+Aplicação publicada:
+
+https://janistonguerra-83471.bubbleapps.io/version-test
+
+---
+
+# 📷 Telas da Aplicação
+
+## Tela de Login
+
+![Login](images/login.png)
+
+Permite que usuários façam login ou criem uma nova conta para acessar o sistema.
+
+---
+
+## Dashboard
+
+![Dashboard](images/dashboard.png)
+
+O dashboard apresenta um resumo geral das tarefas e permite acesso rápido às funcionalidades principais.
+
+---
+
+## Criação de Tarefas
+
+![Criar tarefa](images/criar-tarefa.png)
+
+Formulário utilizado para registrar novas tarefas no sistema.
+
+---
+
+# 🗄️ Estrutura do Banco de Dados
+
+O banco de dados foi modelado dentro do **Bubble**, utilizando entidades relacionais.
+
+## Entidade: Task
+
+Campos principais:
+
+* title
+* description
+* assignee
+* creator
+* due_date
+* status
+
+Essa entidade representa as tarefas do sistema.
+
+---
+
+## Entidade: Comment
+
+Campos principais:
+
+* content
+* author
+* task
+
+Permite que usuários comentem dentro das tarefas.
+
+---
+
+## Entidade: Notification
+
+Utilizada para registrar eventos importantes da aplicação e informar usuários sobre atualizações.
+
+---
+
+# 🔄 Workflows e Lógica da Aplicação
+
+A lógica do sistema foi implementada através de workflows visuais da plataforma Bubble.
+
+### Criação de Tarefa
+
+Quando o usuário clica em **Criar tarefa**, o sistema:
+
+1. Executa um workflow
+2. Cria um novo registro na tabela **Task**
+3. Define o usuário atual como criador
+4. Atualiza automaticamente o dashboard
+
+---
+
+### Comentários
+
+Ao adicionar um comentário:
+
+1. Um registro é criado na tabela **Comment**
+2. O comentário é associado à tarefa correspondente
+3. Notificações podem ser geradas para outros usuários
+
+---
+
+# 🧩 Tecnologias Utilizadas
+
+* **Bubble** – Desenvolvimento da aplicação
+* Banco de dados nativo do Bubble
+* Interface visual no-code
+* Workflows automatizados
+
+---
+
+# 📦 Estrutura do Projeto
+
+```
+teamflow-project
+│
+├── README.md
+│
+└── images
+     ├── login.png
+     ├── dashboard.png
+     ├── criar-tarefa.png
+     ├── database-task.png
+     └── database-comment.png
+```
+
+---
+
+# ⚙️ Como Testar a Aplicação
+
+1. Acesse o link da aplicação
+2. Crie uma nova conta
+3. Faça login no sistema
+4. Crie uma nova tarefa
+5. Atribua um responsável
+6. Atualize o status da tarefa
+7. Adicione comentários
+
+---
+
+# 🔧 Publicação
+
+A aplicação foi publicada utilizando os recursos de deploy da plataforma **Bubble**, que permite manter ambientes separados de desenvolvimento e produção.
+
+---
+
+# 🔄 Manutenção e Evolução
+
+Para evolução futura do sistema, podem ser implementadas melhorias como:
+
+* Integração com ferramentas externas
+* Sistema de permissões de usuário
+* Dashboard analítico avançado
+* Notificações em tempo real
+
+---
+
+# 👨‍💻 Autor
+
+Projeto desenvolvido por **Janiston Guerra** como parte de um desafio acadêmico de desenvolvimento utilizando plataformas **No-Code / Low-Code**.
+
+---
+
+# 📄 Licença
+
+Este projeto foi desenvolvido para fins educacionais.
